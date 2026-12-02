@@ -67,6 +67,7 @@ button{cursor:pointer;background:none;border:0}
 /* layout */
 .app{max-width:640px;margin:0 auto;padding:0 16px calc(96px + var(--safe-b))}
 .demo-bar{background:var(--cocoa);color:#fff;font-size:13px;line-height:1.35;padding:9px 16px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center}
+.demo-bar .demo-price{font-size:12px;opacity:.92;white-space:nowrap}
 .demo-bar a{color:#fff;font-weight:600;background:rgba(255,255,255,.18);padding:4px 10px;border-radius:999px;text-decoration:none;white-space:nowrap}
 .topbar{display:flex;align-items:center;justify-content:space-between;padding:18px 0 12px;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
@@ -492,6 +493,7 @@ input[type='date'].input::-webkit-datetime-edit{padding:0}
 <div id="demo-bar" class="demo-bar" hidden>
   <span><strong>DEMO VERSION</strong> — features are fully interactive but data resets on refresh</span>
   <a id="demo-cta" href="https://cleartrackapps.com/#bootstraps">Get Bootstraps</a>
+  <span class="demo-price">$4.99 one-time, plus VAT in the UK &amp; EU</span>
 </div>
 
 <div class="app">
@@ -591,7 +593,7 @@ input[type='date'].input::-webkit-datetime-edit{padding:0}
 <script>
 (function(){
 'use strict';
-var APP_VERSION='1.7.3';
+var APP_VERSION='1.7.4';
 var DEMO=!!window.GC_DEMO;
 var KEY='bootstraps_v1';
 var BACKUP_NAME='bootstraps-backup.json';
