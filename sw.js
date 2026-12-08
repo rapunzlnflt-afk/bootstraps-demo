@@ -1,5 +1,5 @@
 // Bootstraps service worker. Bump CACHE_VERSION with every release (matches version.json).
-const CACHE_VERSION = 'bootstraps-demo-1.7.4';
+const CACHE_VERSION = 'bootstraps-demo-1.7.5';
 // Only this app's own caches. Every CleartrackApps app shares cleartrackapps.com, so they all share one cache store.
 const isOwnCache = (k) => k.startsWith('bootstraps-demo-');
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './logo-96.png'];
